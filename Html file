@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Marketplace</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+    }
+    header {
+      background: #007bff;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 2rem auto;
+    }
+    .item {
+      background: white;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .item img {
+      max-width: 100%;
+      border-radius: 5px;
+    }
+    .item h2 {
+      margin: 0.5rem 0;
+    }
+    .item p {
+      color: #555;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #f1f1f1;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Simple Marketplace</h1>
+    <p>Buy and sell items easily</p>
+  </header>
+
+  <div class="container">
+    <div class="item">
+      <img src="https://via.placeholder.com/400x200" alt="Item Image">
+      <h2>iPhone 13</h2>
+      <p>₦350,000 — Almost new, 128GB</p>
+    </div>
+
+    <div class="item">
+      <img src="https://via.placeholder.com/400x200" alt="Item Image">
+      <h2>Samsung TV</h2>
+      <p>₦180,000 — 42-inch Smart TV</p>
+    </div>
+
+    <div class="item">
+      <img src="https://via.placeholder.com/400x200" alt="Item Image">
+      <h2>Used Laptop</h2>
+      <p>₦200,000 — Core i5, 8GB RAM, 256GB SSD</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Simple Marketplace</p>
+  </footer>
+</body>
+</html>      <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Simple Marketplace</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+    }
+    header {
+      background: #007bff;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav {
+      background: #0056b3;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      width: 90%;
+      max-width: 800px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #f1f1f1;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>About Simple Marketplace</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="container">
+    <h2>Who We Are</h2>
+    <p>
+      Welcome to <strong>Simple Marketplace</strong> — a platform created to make buying and selling items easy for everyone.  
+      Whether you’re decluttering your home or looking for a good deal, this is the place to connect.
+    </p>
+
+    <h2>Our Mission</h2>
+    <p>
+      To provide a simple, user-friendly space where people can list their items and find great bargains without stress.
+    </p>
+
+    <h2>Future Plans</h2>
+    <p>
+      We’re starting small, but we plan to expand by adding features like user accounts, search filters, and direct messaging between buyers and sellers.
+    </p>
+  </div>
+
+  <footer>
+    <p>© 2025 Simple Marketplace</p>
+  </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Global Innovations</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+    }
+    header {
+      background: #007bff;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav {
+      background: #0056b3;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      width: 90%;
+      max-width: 800px;
+      margin: 2rem auto;
+      background: white;
+      padding: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #007bff;
+    }
+    p {
+      font-size: 1rem;
+      color: #333;
+    }
+    .contact-info {
+      margin-top: 1rem;
+      line-height: 1.8;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #f1f1f1;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Contact Global Innovations</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="container">
+    <h2>Get in Touch</h2>
+    <p>
+      Have questions, want to list your items, or need support?  
+      Reach out to us anytime through the details below:
+    </p>
+
+    <div class="contact-info">
+      <p><strong>Business Name:</strong> Global Innovations</p>
+      <p><strong>Email:</strong> <a href="mailto:boluwatobiloba37@gmail.com">boluwatobiloba37@gmail.com</a></p>
+      <p><strong>WhatsApp:</strong> <a href="https://wa.me/2349020052702" target="_blank">09020052702</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Global Innovations</p>
+  </footer>
+</body>
+</html>
